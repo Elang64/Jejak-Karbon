@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalkulator Penggunaan Listrik</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="calculator-container">
+      <div class="calculator-wrapper">
+        <div class="calculator-card">
+          <h1 class="calculator-title">
+            Kalkulator Penggunaan Listrik
+          </h1>
+
+          <div class="appliances-list" id="appliancesList">
+            <!-- Appliances will be added here -->
+          </div>
+
+          <button class="add-button" id="addAppliance">
+            <svg class="add-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+            Tambah Peralatan
+          </button>
+
+          <div class="results-section">
+            <h2 class="results-title">
+              Total Penggunaan: <span id="totalKwh">0,0</span> kWh/bulan
+            </h2>
+            <h2 class="results-title">
+              Emisi Karbon: <span id="totalEmissions">0,0</span> kg CO₂/bulan
+            </h2>
+            <p class="results-note">
+              Catatan: Perhitungan ini adalah perkiraan kasar berdasarkan faktor emisi rata-rata.
+              Hasil aktual dapat bervariasi tergantung pada berbagai faktor.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="calculator.js"></script>
+  </body>
+</html>
